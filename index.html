@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuldeep Singh, AI engineer</title>
+<meta name="description" content="Kuldeep Singh is an AI engineer in Pune who builds agents that read difficult documents: handwritten batch records, patent claims and telecom standards.">
+<link rel="canonical" href="https://kuldeepsingh666.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kuldeep Singh, AI engineer">
+<meta property="og:description" content="I build AI agents that read difficult documents: handwritten batch records, patent claims and telecom standards.">
+<meta property="og:url" content="https://kuldeepsingh666.github.io/portfolio/">
+<meta property="og:image" content="https://kuldeepsingh666.github.io/portfolio/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffd84a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b2894" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kuldeep Singh",
+  "jobTitle": "Data Scientist (AI Engineer)",
+  "worksFor": { "@type": "Organization", "name": "Aventior" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+  "sameAs": ["https://github.com/kuldeepsingh666", "https://linkedin.com/in/kuldeepsingh666"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<div class="field">
+  <nav class="wrap" aria-label="Main">
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#cv">CV</a></li>
+      <li class="end"><a href="https://github.com/kuldeepsingh666">GitHub</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero wrap">
+    <div>
+      <h1>Kuldeep Singh</h1>
+      <p class="lead">I’m an AI engineer in Pune. I build agents that read difficult documents: handwritten batch records, patent claims and telecom standards.</p>
+      <div class="buttons">
+        <a class="button" href="Kuldeep_Singh_CV.pdf" download data-cv>Download CV</a>
+        <a class="button plain" href="#work">See my work</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="set">
+        <section class="sheet" id="reader" data-state="done" aria-label="Demo: reading a handwritten form twice">
+          <div class="sheet-top"><h2>Batch record, page 214</h2><span>Sample data</span></div>
+          <div class="grid">
+            <table>
+              <colgroup><col><col><col><col></colgroup>
+              <thead><tr><th scope="col">Entry</th><th scope="col">On the page</th><th scope="col">First pass</th><th scope="col">Second pass</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Start time</th><td class="hand">09:42</td><td>09:42</td><td class="second"><span>09:42</span></td></tr>
+                <tr><th scope="row">Bed temperature, °C</th><td class="hand"><span class="mark">61.4<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path class="ring" d="M58 3C28 -1 3 8 3 21c0 13 24 18 50 17 26-1 45-8 44-20C96 7 74 1 44 5"/></svg></span></td><td><span class="wrong">67.4</span></td><td class="second"><span class="right">61.4</span></td></tr>
+                <tr><th scope="row">Impeller speed, rpm</th><td class="hand">180</td><td>180</td><td class="second"><span>180</span></td></tr>
+                <tr><th scope="row">Moisture, %</th><td class="hand"><span class="mark">2.17<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path class="ring" d="M52 2C24 0 2 9 4 22c2 13 28 17 53 15 25-2 41-10 39-21C94 6 70 0 40 5"/></svg></span></td><td><span class="right">2.17</span></td><td class="second"><span class="wrong">2.11</span></td></tr>
+                <tr><th scope="row">Line cleared</th><td class="hand"><svg viewBox="0 0 60 40" aria-label="Tick" role="img" style="position:static;display:block;width:40px;height:30px"><path d="M12 22c4 3 7 7 9 11C26 21 35 10 49 4" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></td><td>Ticked</td><td class="second"><span>Ticked</span></td></tr>
+                <tr><th scope="row">Operator signature</th><td class="hand"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path class="ring" d="M55 3C26 0 3 9 3 21c0 12 25 18 51 16 26-1 44-9 43-20C96 7 72 1 42 5"/></svg></td><td>Blank</td><td class="second"><span class="missing">Missing</span></td></tr>
+              </tbody>
+            </table>
+            <div class="scan" aria-hidden="true"></div>
+          </div>
+          <div class="verdict">
+            <p role="status" id="verdict">Two readings disagreed, so both were checked against the page. One signature is missing.</p>
+            <button class="button" id="run" type="button" hidden>Run the second pass</button>
+          </div>
+        </section>
+      </div>
+      <p class="note">A simplified sketch of two things I work on at Aventior: a reader that checks handwritten forms twice, and an agent that spots missing signatures and ticks.</p>
+    </div>
+  </header>
+  <script src="reader.js"></script>
+</div>
+
+<main>
+  <section class="section wrap" id="work">
+    <h2>Work</h2>
+    <p class="key">The bars compare before and after. A fainter end marks a range.</p>
+
+    <article class="job">
+      <header>
+        <h3>Aventior</h3>
+        <p>Data Scientist (AI Engineer)<br>April 2026 to now</p>
+      </header>
+      <div>
+        <section class="piece has">
+          <div>
+            <h3>Reading handwritten GMP forms twice</h3>
+            <p>I led the move from a single-pass vision-model OCR pipeline to an agentic two-pass one. The second pass goes over tables and boxes, flags cells where the readings disagree, and verifies the extracted markdown against the page image.</p>
+          </div>
+          <div class="shift">
+            <figure><figcaption>Accuracy</figcaption>
+              <div class="bar"><span>Before</span><span class="track"><i style="width:67%"></i></span><b>67%</b></div>
+              <div class="bar now"><span>After</span><span class="track"><i style="width:92%"></i></span><b>92%</b></div>
+            </figure>
+            <figure><figcaption>False positives</figcaption>
+              <div class="bar"><span>Before</span><span class="track"><i style="width:75%"></i><i style="width:25%"></i></span><b>15–20</b></div>
+              <div class="bar now"><span>After</span><span class="track"><i style="width:5%"></i></span><b>1</b></div>
+            </figure>
+          </div>
+        </section>
+
+        <section class="piece">
+          <div>
+            <h3>A copilot for manufacturing statistics</h3>
+            <p>A multi-agent system on AWS Bedrock that builds and updates charts and answers statistical questions directly from PostgreSQL, across more than 100 tables of drug manufacturing parameters. People ask instead of hunting through dashboards. Langfuse audit trails make every AI-generated calculation traceable.</p>
+          </div>
+        </section>
+
+        <section class="piece has">
+          <div>
+            <h3>Moving AI workloads to Amazon Bedrock</h3>
+            <p>I pioneered an evaluation-driven migration of the company’s GenAI agents and vision models from self-managed EC2. For OCR and extraction, cost fell by about 50–60% with no added latency. I’m also moving the vector database from Weaviate to Qdrant.</p>
+          </div>
+          <div class="shift">
+            <figure><figcaption>Monthly cost at 20–30K pages</figcaption>
+              <div class="bar"><span>Before</span><span class="track"><i style="width:83.3%"></i><i style="width:16.7%"></i></span><b>$100–120</b></div>
+              <div class="bar now"><span>After</span><span class="track"><i style="width:33.3%"></i><i style="width:16.7%"></i></span><b>$40–60</b></div>
+            </figure>
+            <figure><figcaption>Pages processed at once</figcaption>
+              <div class="bar"><span>Before</span><span class="track"><i style="width:10%"></i><i style="width:10%"></i></span><b>5–10</b></div>
+              <div class="bar now"><span>After</span><span class="track"><i style="width:100%"></i></span><b>50+</b></div>
+            </figure>
+          </div>
+        </section>
+
+        <section class="piece">
+          <div>
+            <h3>Checking 500-page manufacturing records</h3>
+            <p>In progress: an agent that parses drug manufacturing PDFs of 500 pages and more, with handwritten entries on fixed templates, and flags documentation issues such as missing signatures and tick marks.</p>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <article class="job">
+      <header>
+        <h3>Wissen Research</h3>
+        <p>AI/ML Engineer<br>January 2024 to April 2026</p>
+      </header>
+      <div>
+        <section class="piece has">
+          <div>
+            <h3>Claim chart generator</h3>
+            <p>A full-stack tool (React and FastAPI) that drafts claim chart reports. It cut drafting time by about 85–90% and became the most widely used internal product.</p>
+          </div>
+          <div class="shift">
+            <figure><figcaption>Time to draft a report</figcaption>
+              <div class="bar"><span>Before</span><span class="track"><i style="width:100%"></i></span><b>4+ hours</b></div>
+              <div class="bar now"><span>After</span><span class="track"><i style="width:8.3%"></i><i style="width:8.3%"></i></span><b>20–40 min</b></div>
+            </figure>
+          </div>
+        </section>
+
+        <section class="piece has">
+          <div>
+            <h3>Patent infringement search</h3>
+            <p>A multi-agent system that takes over first-pass research: it finds products that may infringe and gathers baseline evidence, so analysts can spend their time linking evidence and searching deeper. Used internally by IP analysts and offered to external users as a free trial.</p>
+          </div>
+          <div class="shift">
+            <figure><figcaption>Time to finish a case</figcaption>
+              <div class="bar"><span>Before</span><span class="track"><i style="width:100%"></i></span><b>About 1 week</b></div>
+              <div class="bar now"><span>After</span><span class="track"><i style="width:42.9%"></i><i style="width:14.3%"></i></span><b>3–4 days</b></div>
+            </figure>
+          </div>
+        </section>
+
+        <section class="piece">
+          <div>
+            <h3>Searching telecom standards by patent claim</h3>
+            <p>Analysts paste a claim and get ranked passages with citations, drawn from thousands of 3GPP, IEEE and ITU documents. It replaced manual boolean searches. Built with Qwen3 embeddings, Qdrant and reranking on Google Cloud Run.</p>
+            <p>Scrapy scrapers pick up newly published standards, and scheduled Celery tasks chunk and embed them, so the index stays current without manual re-indexing.</p>
+          </div>
+        </section>
+
+        <section class="piece">
+          <div>
+            <h3>Services that scale</h3>
+            <p>Stateless FastAPI microservices that scale horizontally and run agents concurrently, with Langfuse tracing the infringement system end to end.</p>
+          </div>
+        </section>
+      </div>
+    </article>
+  </section>
+
+  <section class="section band" id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <h3>Patent invalidation agents</h3>
+        <p class="stack">May 2025. Python, FastAPI, RAG, vector databases</p>
+        <p>A multi-agent system that looks for prior art on its own. Because every step reasons over evidence it has just retrieved, it hallucinates less.</p>
+        <ol class="flow">
+          <li>A patent goes in</li>
+          <li>Sub-agents search several web sources for prior art</li>
+          <li>What they find is indexed on the fly</li>
+          <li>Agents reason from that evidence</li>
+        </ol>
+      </article>
+
+      <article class="project">
+        <h3>JIRA attachment scanner</h3>
+        <p class="stack">April 2024. Python, FastAPI, webhooks, VirusTotal API</p>
+        <p>A webhook service that removes malicious files from JIRA with no manual work, with structured logging throughout.</p>
+        <ol class="flow">
+          <li>Someone attaches a file</li>
+          <li>JIRA calls the webhook</li>
+          <li>VirusTotal scans the file</li>
+          <li class="stop">Malicious files are deleted</li>
+        </ol>
+      </article>
+
+      <div class="repos">
+        <h3>Code on GitHub</h3>
+        <ul>
+          <li>
+            <a href="https://github.com/kuldeepsingh666/rag_system">rag_system</a>
+            <span>Question answering over documents, with query expansion, multi-hop retrieval and its own evaluation suite, including a hallucination stress test.</span>
+            <span class="stack">LangGraph, OpenAI, FAISS</span>
+          </li>
+          <li>
+            <a href="https://github.com/kuldeepsingh666/auth-api">auth-api</a>
+            <span>Sign-up, login and profiles with JWT tokens, bcrypt passwords and role-based access.</span>
+            <span class="stack">FastAPI, SQLAlchemy, SQLite</span>
+          </li>
+          <li>
+            <a href="https://github.com/kuldeepsingh666/ai-web-scraper">ai-web-scraper</a>
+            <span>Give it a page and describe what you want in plain words. A local Llama 3.2 model pulls it out.</span>
+            <span class="stack">Selenium, LangChain, Ollama</span>
+          </li>
+          <li>
+            <a href="https://github.com/kuldeepsingh666/Go-Scraper-with-AWS">Go-Scraper-with-AWS</a>
+            <span>A small Go scraper that follows pagination and stores results in MySQL on AWS RDS.</span>
+            <span class="stack">Go, goquery, MySQL</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Languages</dt><dd>Python, Go, SQL</dd></div>
+      <div><dt>AI agents and LLMs</dt><dd>Agentic AI, multi-agent systems, LangChain, LangGraph, Google ADK, Gemini SDK, RAG, tool calling, function calling, evals</dd></div>
+      <div><dt>Backend and APIs</dt><dd>FastAPI, Flask, REST APIs, webhooks, Celery, Scrapy</dd></div>
+      <div><dt>Databases</dt><dd>PostgreSQL, Qdrant, SQLite, Redis (caching)</dd></div>
+      <div><dt>Cloud and DevOps</dt><dd>AWS (Bedrock, EC2, S3, Lambda), Google Cloud (Cloud Run), Docker, GitHub Actions, Linux, Bash</dd></div>
+      <div><dt>Observability</dt><dd>Langfuse, tracing, experiment tracking, prompt evaluation</dd></div>
+    </dl>
+    <div class="school">
+      <h3>Education</h3>
+      <p>Bachelor of Computer Applications (Science), CGPA 8.8<br>Modern College of Arts, Science and Commerce (Autonomous), Pune, 2021 to 2024</p>
+    </div>
+  </section>
+
+  <section class="section field" id="cv">
+    <div class="wrap cv">
+      <div>
+        <h2>Take the CV with you</h2>
+        <p class="lead">Everything above on one page, as a PDF.</p>
+        <div class="buttons">
+          <a class="button" href="Kuldeep_Singh_CV.pdf" download data-cv>Download CV</a>
+          <a class="button plain" href="Kuldeep_Singh_CV.pdf" data-cv>Open CV</a>
+        </div>
+        <dl class="contact">
+          <div><dt>Email</dt><dd><a href="mailto:kuldeepsinghofficial@zohomail.in">kuldeepsinghofficial@zohomail.in</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/kuldeepsingh666">kuldeepsingh666</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/kuldeepsingh666">kuldeepsingh666</a></dd></div>
+        </dl>
+      </div>
+      <a class="paper" href="Kuldeep_Singh_CV.pdf" data-cv>
+        <span class="set" style="display:block"><span class="sheet" style="display:block"><img src="cv-page.webp" width="1105" height="1430" loading="lazy" alt="Kuldeep Singh’s one-page CV. Opens the PDF."></span></span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Kuldeep Singh</div></footer>
+</body>
+</html>
