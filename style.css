@@ -141,10 +141,13 @@ h1 { font-size: min(13vw, 6.5rem); line-height: 0.92; font-weight: 800; letter-s
 /* Projects */
 .band { background: var(--band); color: #fff; }
 .band :focus-visible { outline-color: var(--canary); }
+.band .button { background: var(--canary); border-color: var(--canary); color: #141c66; }
+.band .button.plain { background: transparent; border-color: currentColor; color: #fff; }
 .project { margin-top: clamp(40px, 5vw, 60px); }
 .project h3 { font-size: clamp(1.5rem, 2.6vw, 1.9rem); }
 .project .stack { color: #cfd6ff; margin-top: 4px; }
 .project > p:not(.stack) { max-width: 66ch; margin-top: 10px; }
+.project .buttons { margin-top: 28px; }
 .flow { list-style: none; display: grid; margin-top: 24px; }
 .flow li { position: relative; padding: 0 0 22px 32px; line-height: 1.35; font-weight: 600; }
 .flow li::before { content: ""; position: absolute; left: 0; top: 3px; width: 16px; height: 16px; background: var(--canary); }

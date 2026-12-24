@@ -200,6 +200,22 @@
       <h2>Projects</h2>
 
       <article class="project">
+        <h3>Document answers you can check</h3>
+        <p class="stack">December 2026. Python, FastAPI, LangGraph, FAISS, SQLite</p>
+        <p>Ask a question about your documents and see exactly where the answer comes from. Every quote is matched word for word against its source. If the documents don’t hold the answer, it says so. A 40-question evaluation runs on every change to the code.</p>
+        <ol class="flow">
+          <li>You ask a question</li>
+          <li>Search finds the closest passages</li>
+          <li>Each part of the answer comes with a quote</li>
+          <li class="stop">Quotes that aren’t in the source are dropped</li>
+        </ol>
+        <div class="buttons">
+          <a class="button" href="https://kuldeepsingh666.github.io/rag_system/">Try the live demo</a>
+          <a class="button plain" href="https://github.com/kuldeepsingh666/rag_system">See the code</a>
+        </div>
+      </article>
+
+      <article class="project">
         <h3>Patent invalidation agents</h3>
         <p class="stack">May 2025. Python, FastAPI, RAG, vector databases</p>
         <p>A multi-agent system that looks for prior art on its own. Because every step reasons over evidence it has just retrieved, it hallucinates less.</p>
@@ -224,27 +240,12 @@
       </article>
 
       <div class="repos">
-        <h3>Code on GitHub</h3>
+        <h3>More code on GitHub</h3>
         <ul>
-          <li>
-            <a href="https://github.com/kuldeepsingh666/rag_system">rag_system</a>
-            <span>Question answering over documents, with query expansion, multi-hop retrieval and its own evaluation suite, including a hallucination stress test.</span>
-            <span class="stack">LangGraph, OpenAI, FAISS</span>
-          </li>
-          <li>
-            <a href="https://github.com/kuldeepsingh666/auth-api">auth-api</a>
-            <span>Sign-up, login and profiles with JWT tokens, bcrypt passwords and role-based access.</span>
-            <span class="stack">FastAPI, SQLAlchemy, SQLite</span>
-          </li>
           <li>
             <a href="https://github.com/kuldeepsingh666/ai-web-scraper">ai-web-scraper</a>
             <span>Give it a page and describe what you want in plain words. A local Llama 3.2 model pulls it out.</span>
             <span class="stack">Selenium, LangChain, Ollama</span>
-          </li>
-          <li>
-            <a href="https://github.com/kuldeepsingh666/Go-Scraper-with-AWS">Go-Scraper-with-AWS</a>
-            <span>A small Go scraper that follows pagination and stores results in MySQL on AWS RDS.</span>
-            <span class="stack">Go, goquery, MySQL</span>
           </li>
         </ul>
       </div>

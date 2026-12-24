@@ -17,7 +17,7 @@ If the site moves to another address, change the `github.io` links in the top pa
 ## Update it
 
 - **CV:** replace `Kuldeep_Singh_CV.pdf`, keeping the file name. Then replace `cv-page.webp` with a new picture of the page.
-- **Text and projects:** edit `index.html`. To add a repository, copy one `<li>` under "Code on GitHub".
+- **Text and projects:** edit `index.html`. To add a repository, copy one `<li>` under "More code on GitHub".
 - **Colours:** edit the list at the top of `style.css`.
 
 Fonts are Atkinson Hyperlegible Next and Nanum Pen Script, both under the SIL Open Font License (see `fonts/`).
