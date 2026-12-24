@@ -20,4 +20,6 @@ If the site moves to another address, change the `github.io` links in the top pa
 - **Text and projects:** edit `index.html`. To add a repository, copy one `<li>` under "More code on GitHub".
 - **Colours:** edit the list at the top of `style.css`.
 
+`main.py` and `.devcontainer/` are from an earlier Streamlit version. The site doesn't use them.
+
 Fonts are Atkinson Hyperlegible Next and Nanum Pen Script, both under the SIL Open Font License (see `fonts/`).
