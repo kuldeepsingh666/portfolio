@@ -32,25 +32,34 @@
 <body>
 <a class="skip" href="#work">Skip to work</a>
 
-<div class="field">
-  <nav class="wrap" aria-label="Main">
-    <ul>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#cv">CV</a></li>
-      <li class="end"><a href="https://github.com/kuldeepsingh666">GitHub</a></li>
-    </ul>
-  </nav>
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li class="wide"><a href="#skills">Skills</a></li>
+        <li><a href="#cv">Contact</a></li>
+        <li class="wide end"><a href="https://github.com/kuldeepsingh666">GitHub</a></li>
+        <li class="wide"><a href="https://linkedin.com/in/kuldeepsingh666">LinkedIn</a></li>
+      </ul>
+    </nav>
+    <a class="button" href="Kuldeep_Singh_CV.pdf" download data-cv>Download CV</a>
+  </div>
+</header>
 
-  <header class="hero wrap">
+<main>
+<div class="field">
+  <section class="hero wrap" aria-labelledby="hello">
     <div>
-      <h1>Kuldeep Singh</h1>
-      <p class="lead">I’m an AI engineer in Pune. I build agents that read difficult documents: handwritten batch records, patent claims and telecom standards.</p>
-      <div class="buttons">
-        <a class="button" href="Kuldeep_Singh_CV.pdf" download data-cv>Download CV</a>
-        <a class="button plain" href="#work">See my work</a>
-      </div>
+      <h1 id="hello"><span>Kuldeep Singh, AI engineer in Pune</span> I build agents that read difficult documents and check their own work.</h1>
+      <p class="lead">Drug manufacturing records at Aventior. Before that, patents and telecom standards at Wissen Research.</p>
+      <dl class="results" aria-label="Results, before and after">
+        <div><dt>accuracy on handwritten forms</dt><dd><span class="hide">From </span><s>67%</s><span class="hide"> to </span><b>92%</b></dd></div>
+        <div><dt>pages read at once</dt><dd><span class="hide">From </span><s>5–10</s><span class="hide"> to </span><b>50+</b></dd></div>
+        <div><dt>a month to read <span class="keep">20–30K pages</span></dt><dd><span class="hide">From </span><s>$100–120</s><span class="hide"> to </span><b>$40–60</b></dd></div>
+        <div><dt>to draft a patent claim chart</dt><dd><span class="hide">From </span><s>4+ hours</s><span class="hide"> to </span><b>20–40 min</b></dd></div>
+      </dl>
     </div>
 
     <div>
@@ -80,11 +89,10 @@
       </div>
       <p class="note">A simplified sketch of two things I work on at Aventior: a reader that checks handwritten forms twice, and an agent that spots missing signatures and ticks.</p>
     </div>
-  </header>
+  </section>
   <script src="reader.js"></script>
 </div>
 
-<main>
   <section class="section wrap" id="work">
     <h2>Work</h2>
     <p class="key">The bars compare before and after. A fainter end marks a range.</p>
