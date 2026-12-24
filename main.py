@@ -1,84 +1,74 @@
 import streamlit as st
 
-# Title of the portfolio
-st.title('KULDEEP SINGH - Software Developer | DevOps Engineer')
+st.set_page_config(page_title="Kuldeep Singh | AI Engineer", page_icon="🤖")
+
+# Title
+st.title("KULDEEP SINGH - Data Scientist (AI Engineer)")
 
 st.write("""
-📍 **Address:** 838 Kasba Peth, Behind Maya Bakery, Pune 411011  
-📞 **Phone:** +91 7387236721  | ✉ **Email:** [kuldeeps.official@gmail.com](mailto:kuldeeps.official@gmail.com)  
+📍 **Location:** Pune  
+📞 **Phone:** +91 7387236721  | ✉ **Email:** [kuldeepsinghofficial@zohomail.in](mailto:kuldeepsinghofficial@zohomail.in)  
 **LinkedIn:** [linkedin.com/in/kuldeepsingh666](https://www.linkedin.com/in/kuldeepsingh666/)  | **GitHub:** [github.com/kuldeepsingh666](https://github.com/kuldeepsingh666)
 """)
 
 # Technical Skills
-st.header('TECHNICAL SKILLS')
+st.header("TECHNICAL SKILLS")
 st.write("""
-- **Languages & Databases:** Python, Golang, SQL (Postgres, SQLite, MySQL), NoSQL (MongoDB)
-- **Frameworks & Libraries:** Langchain, Gin, BeautifulSoup, Scrapy, Flask, Selenium, Streamlit
-- **Cloud & DevOps:** AWS (EC2, RDS, S3, IAM), GCP (Compute, Cloud SQL, Cloud Run), Docker, Linux
-- **Version Control:** Git, GitHub
-- **Others:** OOP, API Development, AI-Powered Tools, Web Scraping, CRUD API Development with Go
+- **Languages:** Python, Go, SQL
+- **AI Agents & LLMs:** Agentic AI, Multi-Agent Systems, LangChain, LangGraph, Google ADK, Gemini SDK, RAG, Tool Calling, Function Calling, Evals
+- **Backend & APIs:** FastAPI, Flask, REST APIs, Webhooks, Celery, Scrapy
+- **Databases & Vector DBs:** PostgreSQL, Qdrant, SQLite, Redis (caching)
+- **Cloud & DevOps:** AWS (Bedrock, EC2, S3, Lambda), Google Cloud (Cloud Run), Docker, GitHub Actions, Linux, Bash
+- **Observability:** Langfuse, Tracing, Experiment Tracking, Prompt Evaluation
 """)
 
 # Experience
-st.header('PROFESSIONAL EXPERIENCE')
-st.write("""
-**SDE 1 | Wissen Research**  
-*January 2024 – Present*  
-- Developed web scrapers for 100+ websites, boosting data collection efficiency by 40%.
-- Led the creation of a centralized web app for real-time data management, significantly enhancing decision-making processes.
-- Designed CI/CD pipelines with GitLab and AWS, ensuring secure and scalable deployments.
-- Integrated CRUD APIs using Python and Go, improving backend functionality and streamlining database interactions.
+st.header("PROFESSIONAL EXPERIENCE")
 
-**Tech Stack:** Python, Golang, Flask, MySQL, Scrapy, Selenium, BeautifulSoup, Docker, Postman, AWS, GCP, API, SQLite, Go
+st.subheader("Data Scientist (AI Engineer) | Aventior")
+st.markdown("*April 2026 – Present*")
+st.markdown(r"""
+- Architected a multi-agent statistical analytics copilot, powered by AWS Bedrock, that autonomously creates and updates chart/widget visualizations and answers complex statistical queries directly against PostgreSQL data spanning 100+ tables and thousands of rows of drug manufacturing parameters, eliminating traditional dashboard navigation. Instrumented Langfuse compliance-grade audit trails for full traceability of AI-generated calculations.
+- Led migration from a single-pass VLM OCR pipeline (67% accuracy, 15–20 false positives) to an agentic two-pass OCR system for handwritten GMP forms: a second pass over tables and boxes flags cells where the passes disagree and verifies extracted markdown against page images, raising accuracy to 92% and cutting false positives to 1.
+- Building an AI agent that parses 500+ page drug manufacturing PDFs (fixed-template forms with handwritten entries) to automatically flag documentation issues such as missing signatures and tick marks.
+- Pioneered the company's evaluation-driven migration of GenAI agents and VLM workloads from self-managed EC2 to Amazon Bedrock: on VLM OCR/extraction, ~50–60% lower cost (\$40–60 vs \$100–120/month at 20–30K pages) and 5–10× higher concurrency (50+ vs 5–10 pages) with no latency degradation. Also migrating the vector DB from Weaviate to Qdrant.
 """)
 
-# Education
-st.header('EDUCATION')
-st.write("""
-**Modern College of Arts, Science, and Commerce (Autonomous), Pune**  
-*2021 - 2024*  
-- **Bachelor of Computer Applications (Science)**  
-- **CGPA:** 8.9
-
-**Relevant Coursework:** OOP, Databases, SDLC, Discrete Math, Data Structures & Algorithms, Operating Systems, Computer Networks, Web Development, Cloud Computing (AWS)
+st.subheader("AI/ML Engineer | Wissen Research")
+st.markdown("*January 2024 – April 2026*")
+st.markdown("""
+- Built a multi-agent infringement-search system, used internally by IP analysts and offered to external users on free trial, that takes over first-pass research by surfacing candidate infringing products and baseline evidence. Cut end-to-end case turnaround from ~1 week to 3–4 days, freeing analysts for evidence linking and deeper search.
+- Shipped a full-stack Claim Chart Generation Tool (React + FastAPI) that cut report drafting from 4+ hours to 20–40 minutes (~85–90%) and reduced junior hiring needs. It became the most widely used internal product.
+- Architected a RAG pipeline (Qwen3 embeddings + Qdrant + reranking, on Google Cloud Run) replacing manual boolean searches across thousands of 3GPP, IEEE, and ITU standards documents: analysts paste a patent claim and get ranked, citation-grounded passages.
+- Built an automated ingestion pipeline: Scrapy scrapers detect and download newly published standards PDFs, and scheduled Celery tasks chunk and embed them into Qdrant, keeping the index current with no manual re-indexing.
+- Designed stateless FastAPI microservices for horizontal scaling and concurrent agent execution, and instrumented the infringement multi-agent system with Langfuse for end-to-end observability.
 """)
 
 # Projects
-st.header('PROJECTS')
-st.write("""
-**AI-Powered Web Scraper**  
-*May 2024*  
-- Developed an AI-powered web scraper using Llama 3.1 and Ollama, extracting and analyzing data from multiple platforms.
-- Integrated Selenium for automated interactions and deployed on AWS for scalable usage, doubling data extraction efficiency.
+st.header("PROJECTS")
 
-**Algorithmic Trading Bot**  
-*November 2023*  
-- Built an algorithmic trading bot to automate stock trading, boosting transaction efficiency.
-- Integrated APIs to fetch real-time stock data and automate decision-making strategies.
-
-**Infringement Analysis Tool**  
-*September 2024*  
-- Collaborated in a ML-based tool for infringement analysis, focusing on API development and deploying on GCP Cloud Run.
-- Deployed APIs to identify potential legal infringements with high accuracy.
-
-**Project Manager Application**  
-*April 2024*  
-- Designed and implemented a project management tool, fostering cross-departmental collaboration, resulting in a 25% increase in organizational efficiency.
-
-**Web Scrapers Suite**  
-*January 2024*  
-- Developed a suite of web scrapers that automated data collection from multiple platforms, reducing project turnaround times by 50%.
+st.subheader("Patent Invalidation Multi-Agent System")
+st.markdown("*May 2025* · Python, Multi-Agent Systems, RAG, Vector Databases, FastAPI")
+st.markdown("""
+- Designed a multi-agent system in which sub-agents autonomously retrieve prior-art evidence from multiple web sources.
+- Built an on-the-fly RAG pipeline to index and retrieve evidence, grounding agent reasoning and reducing hallucinations.
 """)
 
-# Certifications
-st.header('CERTIFICATIONS')
+st.subheader("JIRA VirusTotal Security Scanner")
+st.markdown("*April 2024* · Python, FastAPI, Webhooks, Security APIs")
+st.markdown("""
+- Webhook service that scans JIRA attachments via VirusTotal and auto-deletes malicious files with zero manual intervention, using event-driven processing, structured logging, and secure API integrations.
+""")
+
+# Education
+st.header("EDUCATION")
 st.write("""
-- **AWS Academy Graduate** - AWS Academy Cloud Foundations
-- **MongoDB Python Developer Path** - MongoDB University
-- **Machine Learning for All** - University of London
-- **Prompt Engineering for Developers** - Infosys Springboard
+**Modern College of Arts, Science and Commerce (Autonomous), Pune**  
+*2021 – 2024*  
+- **Bachelor of Computer Applications (Science)**
+- **CGPA:** 8.8
 """)
 
 # Footer
 st.write("---")
-st.write("© 2024 Kuldeep Singh. All Rights Reserved.")
+st.write("© 2026 Kuldeep Singh. All Rights Reserved.")
