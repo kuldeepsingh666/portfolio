@@ -224,6 +224,40 @@
       </article>
 
       <article class="project">
+        <h3>Can you trust a published backtest?</h3>
+        <p class="stack">December 2026. Python, pandas, SciPy, bootstrapping, Monte Carlo</p>
+        <p>A published day-trading strategy for Nasdaq futures reported a $165,715 profit on past prices. I rebuilt it from its code and got $166,590, so the report holds up. Then I ran it on the months that followed, where it lost $7,439 after costs. A run that bad turns up by chance about 11% of the time, so it isn’t proof that the strategy has stopped working.</p>
+        <figure class="run">
+          <figcaption>Running total of the simulated trades, for one contract, after costs</figcaption>
+          <div class="plot" role="img" aria-label="Line chart from January 2021 to September 2026. The total climbs to about $151,000 by the end of the published test in April 2026, peaks at about $175,000, and ends at about $144,000.">
+            <svg viewBox="0 0 1000 200" preserveAspectRatio="none">
+              <path class="grid-lines" d="M0 32.4H1000M0 86.5H1000M0 140.5H1000"/>
+              <path class="zero" d="M0 194.6H1000"/>
+              <path class="split" d="M928.1 0V200"/>
+              <path class="line" d="M0 194.6L3.3 194L7.6 196.9L10.9 193.1L14.2 195.4L19.6 191.7L27.2 187.2L32.7 194.5L34.9 190.2L41.4 188.5L45.8 197L50.1 194.4L53.4 193.1L59.9 192.7L61 191.7L67.5 198L73 191.3L77.3 193.6L83.9 187.8L85 188.8L91.5 184.8L93.7 188L99.1 183.6L103.5 186L110 187.1L116.6 179.8L119.8 179.9L126.4 176.4L129.6 172.2L131.8 174.8L136.2 170.8L141.6 173L148.1 168.1L150.3 169.3L158 167L161.2 176.4L166.7 173L171 165.3L176.5 163.2L180.8 176.5L184.1 181.8L190.6 173.6L196.1 188.6L198.3 180.2L204.8 187.1L208.1 186.1L214.6 171.9L220 174.3L223.3 166.3L227.7 173.6L229.8 167.6L234.2 170.8L240.7 161.7L244 166L249.5 163.7L253.8 166.6L260.3 155.3L265.8 147L271.2 143.4L274.5 148.1L276.7 145.4L285.4 153.6L289.8 151.4L293 158L299.6 163.2L302.8 159.2L308.3 165.3L309.4 162.3L317 159.9L322.4 149.1L326.8 152.1L330.1 149L333.3 150.4L341 148L343.1 152.7L348.6 152.1L352.9 142L357.3 141.6L361.7 146.7L368.2 144.9L371.5 139.9L374.7 147.6L380.2 148.8L384.5 145.4L391.1 149L395.4 142.4L398.7 144.8L404.1 146.2L410.7 144.7L415 139.7L417.2 137.8L421.6 140.4L429.2 131.2L433.6 130.5L437.9 133.7L444.4 131.7L446.6 131.2L449.9 139.6L457.5 137.5L459.7 140.1L467.3 140.8L471.7 138.4L474.9 141.5L478.2 134.4L484.7 132.5L486.9 136L492.4 129.9L498.9 125.4L504.4 124.3L509.8 118L510.9 119.5L517.4 119.7L520.7 113.9L527.2 113.9L532.7 119.1L538.1 112.9L542.5 119.1L543.6 116.8L550.1 121.1L555.6 121.3L559.9 115.2L564.3 112.9L569.7 119L573 112.6L576.3 108.8L583.9 106.1L586.1 108.3L593.7 109.3L599.1 101.2L602.4 99.1L606.8 102.1L610 110.5L614.4 104L618.7 100.7L625.3 108.2L628.5 96.3L635.1 89.3L638.3 92.5L644.9 105.9L648.1 100.3L654.7 105.4L659 113.2L663.4 106.7L668.8 109.4L669.9 113.5L675.4 115.1L681.9 107.4L687.4 104L690.6 107L696.1 108.2L701.5 98.7L705.9 107.4L708.1 105.1L713.5 110.3L719 103.8L725.5 98.7L729.8 100.7L733.1 90.6L738.6 86.5L740.7 88.4L748.4 97.3L751.6 90L756 97.1L759.3 93.8L764.7 81.9L768 82.1L773.4 74.6L778.9 69.3L786.5 71L790.8 76.1L794.1 85L796.3 81.4L802.8 82.5L807.2 78.5L812.6 81.1L814.8 77.2L820.3 78.6L826.8 78.6L829 75.6L837.7 72.7L841 75.3L846.4 66.3L848.6 71.6L855.1 65L858.4 55.4L863.8 60.6L869.3 48.5L873.6 53.8L876.9 50.1L883.4 55.6L888.9 48.4L890 51.7L897.6 39.5L900.9 45.8L904.1 52.6L908.5 52.4L913.9 36.9L919.4 47.3L923.7 36.5L928.1 30.9"/>
+              <path class="line after" d="M928.1 30.9L930.3 28.9L931.4 31.8L933.6 32.5L936.8 29.4L937.9 28.3L940.1 31.9L943.4 26.2L945.5 24.6L946.6 19.5L949.9 19.6L952.1 14L954.2 16.2L956.4 9.6L958.6 5.2L959.7 6.1L961.9 24.2L965.1 20.1L967.3 27L969.5 42.2L970.6 45.6L972.8 38.6L974.9 42.8L977.1 43.3L979.3 42.7L981.5 40.4L984.7 42L985.8 41.6L988 29.7L991.3 35.3L992.4 34.5L995.6 41.3L998.9 35.5L1000 38.9"/>
+            </svg>
+            <i style="top:19.5%"></i>
+            <b>After the published test</b>
+            <span class="level" style="top:16.2%">$150k</span>
+            <span class="level" style="top:43.2%">$100k</span>
+            <span class="level" style="top:70.3%">$50k</span>
+            <span class="level" style="top:97.3%">$0</span>
+            <span class="year" style="left:0%">2021</span>
+            <span class="year" style="left:17.2%">2022</span>
+            <span class="year" style="left:33.9%">2023</span>
+            <span class="year" style="left:51.5%">2024</span>
+            <span class="year" style="left:70.2%">2025</span>
+            <span class="year" style="left:88.2%">2026</span>
+          </div>
+        </figure>
+        <div class="buttons">
+          <a class="button" href="https://kuldeepsingh666.github.io/opening-range-backtest/">Open the live page</a>
+          <a class="button plain" href="https://github.com/kuldeepsingh666/opening-range-backtest">See the code</a>
+        </div>
+      </article>
+
+      <article class="project">
         <h3>Patent invalidation agents</h3>
         <p class="stack">May 2025. Python, FastAPI, RAG, vector databases</p>
         <p>A multi-agent system that looks for prior art on its own. Because every step reasons over evidence it has just retrieved, it hallucinates less.</p>
