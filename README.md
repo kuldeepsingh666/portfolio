@@ -19,6 +19,7 @@ If the site moves to another address, change the `github.io` links in the top pa
 - **CV:** replace `Kuldeep_Singh_CV.pdf`, keeping the file name. Then replace `cv-page.webp` with a new picture of the page.
 - **Text and projects:** edit `index.html`. To add a repository, copy one `<li>` under "More code on GitHub".
 - **Colours:** edit the list at the top of `style.css`.
+- **After changing `style.css`, `reader.js` or `cv-page.webp`:** raise the number after `?v=` in its link in `index.html`. Browsers keep old files for a while, and the new number makes them load the new one.
 
 `main.py` and `.devcontainer/` are from an earlier Streamlit version. The site doesn't use them.
 
